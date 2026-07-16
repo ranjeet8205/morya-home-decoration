@@ -21,8 +21,8 @@ export default function LoginPage() {
     }
   };
 
-  return (
-    <main className="min-h-screen flex items-center justify-center bg-gray-100">
+return (
+  <main className="min-h-screen flex items-center justify-center bg-gray-100">
       <div className="bg-white p-8 rounded-xl shadow w-full max-w-md">
 
         <h1 className="text-3xl font-bold mb-6 text-center">
@@ -44,7 +44,7 @@ export default function LoginPage() {
           onChange={(e) => setPassword(e.target.value)}
           className="border p-3 rounded-lg w-full mb-4"
         />
-
+        
         <button
           onClick={login}
           className="bg-blue-900 text-white w-full py-3 rounded-lg"

@@ -4,6 +4,8 @@ import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 
 export default function AdminPage() {
+  const [isLoggedIn, setIsLoggedIn] = useState(false);
+  const [password, setPassword] = useState("");
   const [enquiries, setEnquiries] = useState([]);
   const [search, setSearch] = useState("");
   const router = useRouter();
@@ -55,9 +57,22 @@ export default function AdminPage() {
 
   return (
     <main className="min-h-screen p-6 bg-gray-100">
-      <h1 className="text-4xl font-bold mb-6">
-        Admin Panel
-      </h1>
+
+  <div className="flex justify-between items-center mb-6">
+    <h1 className="text-4xl font-bold">
+      Admin Panel
+    </h1>
+
+    <button
+      onClick={() => {
+        localStorage.removeItem("admin");
+        router.push("/login");
+      }}
+      className="bg-red-600 text-white px-5 py-2 rounded-lg hover:bg-red-700"
+    >
+      Logout
+    </button>
+  </div>
 
 <input
   type="text"
