@@ -16,7 +16,7 @@ export default function AdminPage() {
   if (!confirmDelete) return;
 
   await fetch(
-    `http://localhost:5000/enquiry/${id}`,
+    `https://morya-home-decoration-backend.onrender.com/enquiry/${id}`,
     {
       method: "DELETE",
     }
@@ -33,7 +33,7 @@ export default function AdminPage() {
     return;
   }
 
-  fetch("http://localhost:5000/enquiries")
+  fetch("https://morya-home-decoration-backend.onrender.com/enquiries")
     .then((res) => res.json())
     .then((data) =>
       setEnquiries(
@@ -67,7 +67,7 @@ export default function AdminPage() {
   className="border p-3 rounded-lg w-full mb-6"
 />
 <a
-  href="http://localhost:5000/export-excel"
+  href="https://morya-home-decoration-backend.onrender.com/export-excel"
   target="_blank"
   rel="noopener noreferrer"
   className="inline-block mb-6 bg-green-600 text-white px-5 py-3 rounded-lg font-bold"
